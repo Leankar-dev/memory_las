@@ -1,0 +1,29 @@
+{
+  "@@locale": "pt",
+  "appTitle": "Jogo da Memória",
+  "gameTitle": "ENCONTRE OS PARES",
+  "moves": "Movimentos: {count}",
+  "@moves": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "restartTooltip": "Reiniciar",
+  "retry": "Tentar novamente",
+  "errorStorage": "Não foi possível carregar os dados.",
+  "errorUnexpected": "Ocorreu um erro inesperado.",
+  "cardFaceDown": "Carta virada para baixo",
+  "cardFaceUp": "Carta {emoji}",
+  "@cardFaceUp": {
+    "placeholders": {
+      "emoji": {
+        "type": "String"
+      }
+    }
+  },
+  "victoryTitle": "Parabéns!",
+  "victoryMessage": "Você encontrou todos os pares!",
+  "playAgain": "Jogar novamente"
+}

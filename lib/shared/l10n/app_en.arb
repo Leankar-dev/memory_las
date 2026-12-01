@@ -1,0 +1,15 @@
+{
+  "@@locale": "en",
+  "appTitle": "Memory Game",
+  "gameTitle": "FIND THE PAIRS",
+  "moves": "Moves: {count}",
+  "restartTooltip": "Restart",
+  "retry": "Try again",
+  "errorStorage": "Could not load the data.",
+  "errorUnexpected": "An unexpected error occurred.",
+  "cardFaceDown": "Face-down card",
+  "cardFaceUp": "Card {emoji}",
+  "victoryTitle": "Congratulations!",
+  "victoryMessage": "You found all the pairs!",
+  "playAgain": "Play again"
+}
